@@ -1,6 +1,6 @@
 # Безошибочное рисование в Paint.js
 
-Навык `computer-use-paintjs` для ИИ-агентов: безошибочное рисование в Paint (Paint.js) через computer use в DeepSeek Harness. Содержит проверенные приёмы для Polygon, заливки, фигур, текста, выделения, Zoom, меню и сохранения PNG — в видимом Chrome, без headless-режима.
+Навык `computer-use-paintjs` для ИИ-агентов: безошибочное рисование в Paint (Paint.js) через computer use в DeepSeek Harness. Перед началом работы уточняет размер окна Chrome и холста, а затем использует проверенные приёмы для цветов, Polygon, заливки, фигур, текста, выделения, Zoom, меню и сохранения PNG — в видимом Chrome, без headless-режима.
 
 ## Использование
 
